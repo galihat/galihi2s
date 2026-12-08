@@ -1,0 +1,11 @@
+# Hasil build (termasuk build_lama_30sep, build_langkah0, dll.)
+build*/
+
+# Arsip dan file kosong
+i2s.zip
+/i2s.c
+
+# Program debug lama yang tidak dipakai lagi
+i2s_diag/
+i2s_monitor/
+l2_memtest/
